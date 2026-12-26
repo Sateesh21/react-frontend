@@ -1,4 +1,4 @@
-export const BASE_URL = "https://react-geniai-project-ew7e.onrender.com";
+export const BASE_URL = "https://full-stack-backend-3-aacx.onrender.com";
 
 export const API_PATHS = {
     AUTH: {

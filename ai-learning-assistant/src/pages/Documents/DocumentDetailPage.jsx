@@ -44,7 +44,7 @@ const DocumentDetailPage = () => {
       return filePath;
     }
 
-    const baseUrl = process.env.REACT_APP_API_URL || 'https://react-geniai-project-ew7e.onrender.com';
+    const baseUrl = process.env.REACT_APP_API_URL || 'https://full-stack-backend-3-aacx.onrender.com';
     return `${baseUrl}${filePath.startsWith('/') ? '' : '/'}${filePath}`;
   };
 
